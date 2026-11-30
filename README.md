@@ -79,7 +79,7 @@ Configs are self-explanatory; notes below cover only what isn't obvious from the
 
 **xdg-desktop-portal.** `niri-portals.conf` is the stock niri file plus `FileChooser=gtk;`. Without it Flatpak apps (ungoogled Chromium) get no file picker. `gtk` is pinned alone because the GNOME backend needs a GNOME session.
 
-**tmux.** `Alt-c` (or `prefix + C`) runs `scripts/toggle-console.sh`, which stashes the active pane in a hidden `_stash` window and joins it back on the next press.
+**tmux.** `Alt-c` (or `prefix + C`) runs `scripts/toggle-console.sh`, which stashes the active pane in a hidden `_stash` window and joins it back on the next press. `prefix + |` and `prefix + -` split the pane side-by-side and stacked, opening in the current pane's directory.
 
 **vlc.** `vlcrc` tracks only the non-default keys. Saving in VLC's preferences replaces the symlink with a real file, which `deploy.sh` then reports as a `SKIP`. `deploy.sh` makes VLC the video/audio default when `vlc.desktop` exists.
 
