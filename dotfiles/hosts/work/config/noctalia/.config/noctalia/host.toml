@@ -38,6 +38,9 @@ type = "power_profile"
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
 
+[notification]
+monitors = [ "DP-1", "DP-6" ]
+
 [lockscreen]
 monitors = [ "DP-1", "DP-6" ]
 

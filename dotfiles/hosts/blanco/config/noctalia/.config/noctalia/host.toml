@@ -26,6 +26,9 @@ type = "power_profile"
 [[control_center.shortcuts]]
 type = "noctalia/screen_recorder:toggle"
 
+[notification]
+monitors = [ "DP-6" ]
+
 [lockscreen]
 monitors = [ "DP-6" ]
 
