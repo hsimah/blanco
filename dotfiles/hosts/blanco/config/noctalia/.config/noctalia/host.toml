@@ -8,6 +8,11 @@ audio_codec = "aac"
 [bar.main]
 start = ["workspaces", "clock", "media", "active_window"]
 
+[control_center]
+sidebar = "full"
+sidebar_section = "full"
+width = 1080
+
 [[control_center.shortcuts]]
 type = "wifi"
 
