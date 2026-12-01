@@ -15,10 +15,10 @@ output "Samsung Display Corp. 0x419F Unknown" {
     position x=0 y=0
 }
 
-// [work] Dell; landscape; positioned left of laptop
+// [work] Dell; landscape; positioned left of laptop, bottoms aligned
 output "Dell Inc. DELL P3222QE D135T83" {
     scale 1.25
-    position x=-3072 y=0
+    position x=-3072 y=-700
 }
 
 // [home] Dell; landscape; positioned left of laptop
