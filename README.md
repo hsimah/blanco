@@ -62,7 +62,7 @@ To add a shared package, run `./scripts/add-package.sh <name>`, which moves `~/.
 
 ## Tests
 
-[`scripts/test.sh`](scripts/test.sh) runs `scripts/tests/test_*.sh`. Each deploys into a throwaway `$HOME` and asserts on the result. CI runs it on every push and pull request. Requires `stow`.
+[`scripts/test.sh`](scripts/test.sh) runs `scripts/tests/test_*.sh`. Each deploys into a throwaway `$HOME` and asserts on the result. CI (`.forgejo/workflows/test.yml`, on the Forgejo runner) runs it on every push and pull request. Requires `stow`.
 
 ```bash
 ./scripts/test.sh              # all tests
